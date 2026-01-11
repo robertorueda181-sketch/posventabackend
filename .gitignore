@@ -1,0 +1,51 @@
+# ##########################
+# .NET / Visual Studio
+# ##########################
+
+# Salidas de compilación (Binarios)
+[Bb]in/
+[Oo]bj/
+[Rr]elease/
+[Dd]ebug/
+
+# Archivos específicos de Visual Studio (IDE)
+.vs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Archivos de caché de paquetes (NuGet)
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+
+# ##########################
+# Seguridad y Configuración (¡IMPORTANTE!)
+# ##########################
+
+# Evita subir tu cadena de conexión y secretos locales
+appsettings.Development.json
+UserSecrets/
+secrets.json
+*.pem
+
+# Si usas Entity Framework Core para la base de datos de tu web
+*.db
+*.db-shm
+*.db-wal
+
+# ##########################
+# Publicación y Logs
+# ##########################
+publish/
+*.log
+/logs
+/TestResults
+
+# ##########################
+# Sistema Operativo
+# ##########################
+.DS_Store
+Thumbs.db

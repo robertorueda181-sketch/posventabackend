@@ -1,0 +1,397 @@
+2026-01-10 16:22:18.567 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 16:22:22.358 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 16:25:05.707 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 16:25:12.153 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 16:26:21.905 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 16:26:24.549 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 16:26:27.752 -05:00 [WRN] IniciaSesionAsync(): El Correo admin@gmail.com no se encuentra en la base de datos 
+2026-01-10 16:30:02.135 -05:00 [INF] Iniciando validación Request RegistrarUsuarioRequest
+2026-01-10 16:30:02.217 -05:00 [ERR] Se encontraron errores en los parametros de entrada: 
+2026-01-10 16:30:02.217 -05:00 [ERR] Propiedad 'IdRol': Id Rol no debe ser vacío
+2026-01-10 16:30:02.217 -05:00 [ERR] Propiedad 'IdRol': Id Rol valor incorrecto
+2026-01-10 16:30:02.217 -05:00 [ERR] Propiedad 'IdGenero': Id Genero no debe ser vacío
+2026-01-10 16:30:02.217 -05:00 [ERR] Propiedad 'IdGenero': Id Genero valor incorrecto
+2026-01-10 16:30:02.217 -05:00 [ERR] Propiedad 'IdTipoDocumento': Id Tipo Documento no debe ser vacío
+2026-01-10 16:30:02.217 -05:00 [ERR] Propiedad 'IdTipoDocumento': Id Tipo Documento valor incorrecto
+2026-01-10 16:30:02.217 -05:00 [ERR] Propiedad 'Fecha_Nacimiento': Fecha_ Nacimiento no tiene la edad requerida para poder continuar en nuestro sistema
+2026-01-10 16:30:02.217 -05:00 [ERR] Propiedad 'Contrasenia': Contrasenia No cumple con la cantidad de digitos de una contraseña segura. Minimo 12 digitos.
+2026-01-10 16:30:02.217 -05:00 [ERR] Propiedad 'Contrasenia': Contrasenia debe incluir al menos una mayúscula, una minúscula, un número y un símbolo especial.
+2026-01-10 16:30:49.267 -05:00 [INF] Iniciando validación Request RegistrarUsuarioRequest
+2026-01-10 16:30:49.269 -05:00 [ERR] Se encontraron errores en los parametros de entrada: 
+2026-01-10 16:30:49.269 -05:00 [ERR] Propiedad 'IdRol': Id Rol no debe ser vacío
+2026-01-10 16:30:49.269 -05:00 [ERR] Propiedad 'IdRol': Id Rol valor incorrecto
+2026-01-10 16:30:49.269 -05:00 [ERR] Propiedad 'IdTipoDocumento': Id Tipo Documento no debe ser vacío
+2026-01-10 16:30:49.269 -05:00 [ERR] Propiedad 'IdTipoDocumento': Id Tipo Documento valor incorrecto
+2026-01-10 16:30:49.269 -05:00 [ERR] Propiedad 'Contrasenia': Contrasenia No cumple con la cantidad de digitos de una contraseña segura. Minimo 12 digitos.
+2026-01-10 16:31:03.805 -05:00 [INF] Iniciando validación Request RegistrarUsuarioRequest
+2026-01-10 16:31:03.806 -05:00 [ERR] Se encontraron errores en los parametros de entrada: 
+2026-01-10 16:31:03.806 -05:00 [ERR] Propiedad 'IdRol': Id Rol no debe ser vacío
+2026-01-10 16:31:03.806 -05:00 [ERR] Propiedad 'IdRol': Id Rol valor incorrecto
+2026-01-10 16:31:03.806 -05:00 [ERR] Propiedad 'IdTipoDocumento': Id Tipo Documento no debe ser vacío
+2026-01-10 16:31:03.806 -05:00 [ERR] Propiedad 'IdTipoDocumento': Id Tipo Documento valor incorrecto
+2026-01-10 16:31:19.872 -05:00 [INF] Iniciando validación Request RegistrarUsuarioRequest
+2026-01-10 16:31:19.913 -05:00 [INF] Iniciando creación de cuenta del usuario: roberto@gmail.com. Validando datos...
+2026-01-10 16:31:20.191 -05:00 [INF] AddUsuarioAsync(): Generando SALT para el correo electronico roberto@gmail.com
+2026-01-10 16:31:20.195 -05:00 [INF] AddUsuarioAsync(): Generando HASH para el correo electronico roberto@gmail.com
+2026-01-10 16:31:20.387 -05:00 [INF] AddUsuarioAsync(): Insertando datos a la tabla Usuario para el Correo: roberto@gmail.com
+2026-01-10 16:31:52.205 -05:00 [ERR] ControllerName: Usuario ActionName: Insert Exception: System.TimeZoneNotFoundException: The time zone ID 'string' was not found on the local computer.
+   at System.TimeZoneInfo.FindSystemTimeZoneById(String id)
+   at System.TimeZoneInfo.ConvertTimeBySystemTimeZoneId(DateTime dateTime, String destinationTimeZoneId)
+   at PERFISOFT.VENTASPLATFORM.INFRASTRUCTURE.CROSSCUTTING.Extensions.DateTimeExtensions.ConvertDateTimeClient(DateTime date, String destinationTimeZoneId) in D:\proyectos\POS\sistemadeventas\2-backend\sol.ventasPlatform\PERFISOFT.VENTASPLATFORM.INFRASTRUCTURE.CROSSCUTTING\Extensions\DateTimeExtensions.cs:line 7
+   at PERFISOFT.VENTASPLATFORM.INFRASTRUCTURE.CROSSCUTTING.MapperExtensions.MapperExtensions.<>c.<.ctor>b__0_0(RegistrarUsuarioRequest src, Usuario dst) in D:\proyectos\POS\sistemadeventas\2-backend\sol.ventasPlatform\PERFISOFT.VENTASPLATFORM.INFRASTRUCTURE.CROSSCUTTING\MapperExtensions\MapperExtensions.cs:line 70
+   at lambda_method68(Closure, Object, Usuario, ResolutionContext)
+   at AutoMapper.Mapper.MapCore[TSource,TDestination](TSource source, TDestination destination, ResolutionContext context, Type sourceType, Type destinationType, MemberMap memberMap)
+   at AutoMapper.Mapper.Map[TSource,TDestination](TSource source, TDestination destination)
+   at AutoMapper.Mapper.Map[TDestination](Object source)
+   at PERFISOFT.VENTASPLATFORM.APPLICATION.Implementation.UsuarioService.InsertAsync(RegistrarUsuarioRequest request) in D:\proyectos\POS\sistemadeventas\2-backend\sol.ventasPlatform\PERFISOFT.VENTASPLATFORM.APPLICATION\Implementation\UsuarioService.cs:line 145
+   at PERFISOFT.VENTASPLATFORM.API.Controllers.UsuarioController.InsertAsync(RegistrarUsuarioRequest request) in D:\proyectos\POS\sistemadeventas\2-backend\sol.ventasPlatform\PERFISOFT.VENTASPLATFORM.API\Controllers\UsuarioController.cs:line 86
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted) Exception Message: 
+2026-01-10 16:32:08.907 -05:00 [INF] Iniciando validación Request RegistrarUsuarioRequest
+2026-01-10 16:32:08.909 -05:00 [INF] Iniciando creación de cuenta del usuario: roberto@gmail.com. Validando datos...
+2026-01-10 16:32:08.949 -05:00 [INF] AddUsuarioAsync(): Generando SALT para el correo electronico roberto@gmail.com
+2026-01-10 16:32:08.949 -05:00 [INF] AddUsuarioAsync(): Generando HASH para el correo electronico roberto@gmail.com
+2026-01-10 16:32:09.235 -05:00 [INF] AddUsuarioAsync(): Insertando datos a la tabla Usuario para el Correo: roberto@gmail.com
+2026-01-10 16:32:09.844 -05:00 [INF] AddUsuarioAsync(): Se insertaron los datos correctamente en la tabla Usuario para el Correo: roberto@gmail.com
+2026-01-10 16:32:09.844 -05:00 [INF] AddUsuarioAsync(): Insertando datos en las tablas correspondientes a las credenciales para el correo: roberto@gmail.com
+2026-01-10 16:32:09.990 -05:00 [INF] AddUsuarioAsync(): Preparando envio de correo a. roberto@gmail.com
+2026-01-10 16:32:25.122 -05:00 [ERR] ControllerName: Usuario ActionName: Insert Exception: MailKit.Security.AuthenticationException: 535: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials a1e0cc1a2514c-944124e906esm12253109241.14 - gsmtp
+ ---> MailKit.Net.Smtp.SmtpCommandException: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials a1e0cc1a2514c-944124e906esm12253109241.14 - gsmtp
+   --- End of inner exception stack trace ---
+   at MailKit.Net.Smtp.SmtpClient.AuthenticateAsync(Encoding encoding, ICredentials credentials, CancellationToken cancellationToken)
+   at PERFISOFT.VENTASPLATFORM.INFRASTRUCTURE.CROSSCUTTING.Email.EmailService.SendNotificationAsync(String correoPara, String correoContenido, String asunto) in D:\proyectos\POS\sistemadeventas\2-backend\sol.ventasPlatform\PERFISOFT.VENTASPLATFORM.INFRASTRUCTURE.CROSSCUTTING\Email\EmailService.cs:line 42
+   at PERFISOFT.VENTASPLATFORM.APPLICATION.Implementation.UsuarioService.InsertAsync(RegistrarUsuarioRequest request) in D:\proyectos\POS\sistemadeventas\2-backend\sol.ventasPlatform\PERFISOFT.VENTASPLATFORM.APPLICATION\Implementation\UsuarioService.cs:line 176
+   at PERFISOFT.VENTASPLATFORM.API.Controllers.UsuarioController.InsertAsync(RegistrarUsuarioRequest request) in D:\proyectos\POS\sistemadeventas\2-backend\sol.ventasPlatform\PERFISOFT.VENTASPLATFORM.API\Controllers\UsuarioController.cs:line 86
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted) Exception Message: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials a1e0cc1a2514c-944124e906esm12253109241.14 - gsmtp
+2026-01-10 16:33:39.223 -05:00 [INF] Iniciando validación Request RegistrarUsuarioRequest
+2026-01-10 16:33:43.963 -05:00 [INF] Iniciando creación de cuenta del usuario: roberto@gmail.com. Validando datos...
+2026-01-10 16:33:47.343 -05:00 [WRN] El correo roberto@gmail.com ya se encuentra registrado en la base de datos 
+2026-01-10 16:37:50.834 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 16:37:50.924 -05:00 [ERR] Se encontraron errores en los parametros de entrada: 
+2026-01-10 16:37:50.925 -05:00 [ERR] Propiedad 'Correo': Correo no tiene un email válido
+2026-01-10 16:37:50.925 -05:00 [ERR] Propiedad 'Correo': Correo No cumple con la cantidad de digitos de un nombre de usuario seguro. Mínimo 12 digitos.
+2026-01-10 16:37:50.925 -05:00 [ERR] Propiedad 'Clave': Clave No cumple con la cantidad de digitos de una contraseña segura. Minimo 12 digitos.
+2026-01-10 16:37:50.925 -05:00 [ERR] Propiedad 'Clave': Clave debe incluir al menos una mayúscula, una minúscula, un número y un símbolo especial.
+2026-01-10 16:39:09.529 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 16:39:11.758 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 16:39:11.884 -05:00 [WRN] IniciaSesionAsync(): El Correo admin@gmail.com no se encuentra en la base de datos 
+2026-01-10 16:39:39.756 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 16:39:41.973 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión roberto@gmail.com
+2026-01-10 16:39:59.041 -05:00 [ERR] ControllerName: Auth ActionName: IniciaSesion Exception: System.ArgumentOutOfRangeException: IDX10720: Unable to create KeyedHashAlgorithm for algorithm 'HS256', the key size must be greater than: '256' bits, key has '192' bits. (Parameter 'keyBytes')
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.ValidateKeySize(Byte[] keyBytes, String algorithm, Int32 expectedNumberOfBytes)
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.CreateKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.CreateKeyedHashAlgorithm()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.CreateInstance()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.Allocate()
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.GetKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.Sign(Byte[] input)
+   at Microsoft.IdentityModel.JsonWebTokens.JwtTokenUtilities.CreateEncodedSignature(String input, SigningCredentials signingCredentials)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(SecurityToken token)
+   at PERFISOFT.VENTASPLATFORM.INFRASTRUCTURE.CROSSCUTTING.Authentication.JwTokenGenerator.GenerateTokenSignIn(Guid idUsuarioGuid, String nombres, String apellidos, String correo, Int32 idRol, String nombreRol, Int32 idMoneda, String idFoto, String urlfoto) in D:\proyectos\POS\sistemadeventas\2-backend\sol.ventasPlatform\PERFISOFT.VENTASPLATFORM.INFRASTRUCTURE.CROSSCUTTING\Authentication\JwTokenGenerator.cs:line 47
+   at PERFISOFT.VENTASPLATFORM.APPLICATION.Implementation.AuthService.IniciaSesionAsync(IniciaSesionRequest request) in D:\proyectos\POS\sistemadeventas\2-backend\sol.ventasPlatform\PERFISOFT.VENTASPLATFORM.APPLICATION\Implementation\AuthService.cs:line 96
+   at PERFISOFT.VENTASPLATFORM.API.Controllers.AuthController.IniciaSesionAsync(IniciaSesionRequest request) in D:\proyectos\POS\sistemadeventas\2-backend\sol.ventasPlatform\PERFISOFT.VENTASPLATFORM.API\Controllers\AuthController.cs:line 29
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted) Exception Message: 
+2026-01-10 16:41:14.811 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 16:41:18.171 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión roberto@gmail.com
+2026-01-10 16:41:21.470 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: roberto@gmail.com
+2026-01-10 16:46:16.024 -05:00 [INF] Iniciando validación Request RegistrarUsuarioRequest
+2026-01-10 16:46:18.847 -05:00 [INF] Iniciando creación de cuenta del usuario: admin@gmail.com. Validando datos...
+2026-01-10 16:46:18.926 -05:00 [INF] AddUsuarioAsync(): Generando SALT para el correo electronico admin@gmail.com
+2026-01-10 16:46:18.927 -05:00 [INF] AddUsuarioAsync(): Generando HASH para el correo electronico admin@gmail.com
+2026-01-10 16:46:19.261 -05:00 [INF] AddUsuarioAsync(): Insertando datos a la tabla Usuario para el Correo: admin@gmail.com
+2026-01-10 16:46:19.614 -05:00 [INF] AddUsuarioAsync(): Se insertaron los datos correctamente en la tabla Usuario para el Correo: admin@gmail.com
+2026-01-10 16:46:19.614 -05:00 [INF] AddUsuarioAsync(): Insertando datos en las tablas correspondientes a las credenciales para el correo: admin@gmail.com
+2026-01-10 16:46:19.741 -05:00 [INF] AddUsuarioAsync(): Preparando envio de correo a. admin@gmail.com
+2026-01-10 16:46:35.227 -05:00 [ERR] ControllerName: Usuario ActionName: Insert Exception: MailKit.Security.AuthenticationException: 535: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials ada2fe7eead31-5ec772afecasm13217633137.11 - gsmtp
+ ---> MailKit.Net.Smtp.SmtpCommandException: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials ada2fe7eead31-5ec772afecasm13217633137.11 - gsmtp
+   --- End of inner exception stack trace ---
+   at MailKit.Net.Smtp.SmtpClient.AuthenticateAsync(Encoding encoding, ICredentials credentials, CancellationToken cancellationToken)
+   at PERFISOFT.VENTASPLATFORM.INFRASTRUCTURE.CROSSCUTTING.Email.EmailService.SendNotificationAsync(String correoPara, String correoContenido, String asunto) in D:\proyectos\POS\sistemadeventas\2-backend\sol.ventasPlatform\PERFISOFT.VENTASPLATFORM.INFRASTRUCTURE.CROSSCUTTING\Email\EmailService.cs:line 42
+   at PERFISOFT.VENTASPLATFORM.APPLICATION.Implementation.UsuarioService.InsertAsync(RegistrarUsuarioRequest request) in D:\proyectos\POS\sistemadeventas\2-backend\sol.ventasPlatform\PERFISOFT.VENTASPLATFORM.APPLICATION\Implementation\UsuarioService.cs:line 176
+   at PERFISOFT.VENTASPLATFORM.API.Controllers.UsuarioController.InsertAsync(RegistrarUsuarioRequest request) in D:\proyectos\POS\sistemadeventas\2-backend\sol.ventasPlatform\PERFISOFT.VENTASPLATFORM.API\Controllers\UsuarioController.cs:line 86
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted) Exception Message: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials ada2fe7eead31-5ec772afecasm13217633137.11 - gsmtp
+2026-01-10 16:46:50.471 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 16:46:53.036 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 16:46:53.441 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 16:46:59.513 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 16:47:01.766 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 16:47:01.861 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 16:47:09.019 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 16:47:11.031 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 16:47:11.090 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 16:54:38.790 -05:00 [INF] Iniciando validación Request RegistrarUsuarioRequest
+2026-01-10 16:54:41.899 -05:00 [INF] Iniciando creación de cuenta del usuario: admin@gmail.com. Validando datos...
+2026-01-10 16:54:41.948 -05:00 [INF] AddUsuarioAsync(): Generando SALT para el correo electronico admin@gmail.com
+2026-01-10 16:54:41.949 -05:00 [INF] AddUsuarioAsync(): Generando HASH para el correo electronico admin@gmail.com
+2026-01-10 16:54:42.243 -05:00 [INF] AddUsuarioAsync(): Insertando datos a la tabla Usuario para el Correo: admin@gmail.com
+2026-01-10 16:54:42.258 -05:00 [INF] AddUsuarioAsync(): Se insertaron los datos correctamente en la tabla Usuario para el Correo: admin@gmail.com
+2026-01-10 16:54:42.259 -05:00 [INF] AddUsuarioAsync(): Insertando datos en las tablas correspondientes a las credenciales para el correo: admin@gmail.com
+2026-01-10 16:54:42.275 -05:00 [INF] AddUsuarioAsync(): Preparando envio de correo a. admin@gmail.com
+2026-01-10 16:56:01.770 -05:00 [INF] Iniciando validación Request RegistrarUsuarioRequest
+2026-01-10 16:56:05.552 -05:00 [INF] Iniciando creación de cuenta del usuario: admin@gmail.com. Validando datos...
+2026-01-10 16:56:07.925 -05:00 [WRN] El correo admin@gmail.com ya se encuentra registrado en la base de datos 
+2026-01-10 16:56:44.253 -05:00 [INF] Iniciando validación Request RegistrarUsuarioRequest
+2026-01-10 16:56:49.151 -05:00 [INF] Iniciando creación de cuenta del usuario: admin@gmail.com. Validando datos...
+2026-01-10 16:56:49.249 -05:00 [INF] AddUsuarioAsync(): Generando SALT para el correo electronico admin@gmail.com
+2026-01-10 16:56:53.032 -05:00 [INF] AddUsuarioAsync(): Generando HASH para el correo electronico admin@gmail.com
+2026-01-10 16:56:53.244 -05:00 [INF] AddUsuarioAsync(): Insertando datos a la tabla Usuario para el Correo: admin@gmail.com
+2026-01-10 16:56:53.584 -05:00 [INF] AddUsuarioAsync(): Se insertaron los datos correctamente en la tabla Usuario para el Correo: admin@gmail.com
+2026-01-10 16:56:53.584 -05:00 [INF] AddUsuarioAsync(): Insertando datos en las tablas correspondientes a las credenciales para el correo: admin@gmail.com
+2026-01-10 16:56:53.730 -05:00 [INF] AddUsuarioAsync(): Preparando envio de correo a. admin@gmail.com
+2026-01-10 16:57:03.215 -05:00 [INF] AddUsuarioAsync(): Correo de bienvenida enviada correctamente al correo admin@gmail.com
+2026-01-10 16:57:03.817 -05:00 [INF] Se creó el usuario: 0c7f9bea-6a23-4452-b2c1-d6a2dcf23c09
+2026-01-10 16:57:22.550 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 16:57:25.839 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 16:57:26.682 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 16:58:48.859 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 16:58:53.616 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 16:58:54.001 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 16:59:51.386 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 16:59:53.883 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 16:59:54.234 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:03:01.122 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:03:06.605 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:03:06.986 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:05:36.252 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:05:36.253 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:05:36.544 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:06:13.964 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:06:13.964 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:06:14.281 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:06:27.639 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:06:27.641 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:06:27.738 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:08:03.916 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:08:03.917 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:08:04.256 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:09:10.866 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:09:10.867 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:09:11.237 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:14:30.611 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:14:30.619 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:14:31.156 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:15:02.762 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:15:02.765 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:15:02.986 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:17:45.711 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:17:45.720 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:17:46.250 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:18:34.676 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:18:34.678 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:18:35.040 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:18:48.822 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:18:48.823 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:18:48.950 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:21:26.925 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:21:26.928 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:21:27.280 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:21:57.579 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:21:57.579 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:21:57.838 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:31:13.344 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:31:13.356 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:31:14.071 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:31:35.753 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:31:35.760 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:31:36.083 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:32:14.653 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:32:14.653 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:32:14.922 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:32:46.091 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:32:46.091 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:32:46.346 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:37:53.316 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:37:53.325 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:37:53.921 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:39:57.835 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:39:57.837 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:39:58.098 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:41:03.069 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:41:03.071 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:41:03.422 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:41:55.232 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:41:55.232 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:41:55.573 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:44:04.703 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:44:04.704 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:44:05.027 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:44:28.387 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:44:28.391 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:44:28.742 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:47:30.715 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:47:30.719 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:47:31.151 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:49:06.024 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:49:06.024 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:49:06.512 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:54:38.441 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 17:55:31.761 -05:00 [ERR] Usuario - GetAllUserByFilterAsync(): El usuario "3fa85f64-5717-4562-b3fc-2c963f66afa6" no se encuentra en la base de datos
+2026-01-10 17:55:53.052 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:55:53.068 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:55:56.142 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:56:12.752 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 17:57:09.802 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 17:57:09.803 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 17:57:35.674 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 17:58:39.313 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:01:33.877 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 18:01:33.966 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 18:01:43.357 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 18:01:43.601 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:01:43.612 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:03:12.245 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:03:12.245 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:03:35.786 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:03:35.786 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:03:48.463 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:03:48.463 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:03:54.224 -05:00 [INF] Iniciando validación Request ObtenerProductoRequest
+2026-01-10 18:03:56.449 -05:00 [INF] Iniciando validación Request ObtenerCategoriaRequest
+2026-01-10 18:03:58.635 -05:00 [INF] Iniciando validación Request ObtenerMarcaRequest
+2026-01-10 18:04:03.407 -05:00 [INF] Iniciando validación Request ObtenerCategoriaRequest
+2026-01-10 18:04:07.327 -05:00 [INF] Iniciando validación Request ObtenerMarcaRequest
+2026-01-10 18:04:11.151 -05:00 [INF] Iniciando validación Request ObtenerProductoRequest
+2026-01-10 18:09:02.092 -05:00 [INF] Iniciando validación Request ObtenerMetodoPagoRequest
+2026-01-10 18:09:26.787 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:09:26.796 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:09:41.884 -05:00 [INF] Iniciando validación Request ObtenerMetodoPagoRequest
+2026-01-10 18:09:44.887 -05:00 [INF] Iniciando validación Request ObtenerProductoRequest
+2026-01-10 18:09:47.061 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:09:47.062 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:09:54.552 -05:00 [INF] Iniciando validación Request ObtenerMetodoPagoRequest
+2026-01-10 18:38:15.065 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:38:15.065 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:41:30.227 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:41:30.227 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:41:37.263 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:41:37.263 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:41:44.356 -05:00 [INF] Iniciando validación Request ObtenerMetodoPagoRequest
+2026-01-10 18:41:54.151 -05:00 [INF] Iniciando validación Request ObtenerMetodoPagoRequest
+2026-01-10 18:42:08.013 -05:00 [INF] Iniciando validación Request ObtenerMetodoPagoRequest
+2026-01-10 18:42:41.632 -05:00 [INF] Iniciando validación Request ObtenerMetodoPagoRequest
+2026-01-10 18:49:08.286 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:49:08.286 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:49:23.657 -05:00 [INF] Iniciando validación Request ObtenerMetodoPagoRequest
+2026-01-10 18:53:07.527 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:53:07.527 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:53:08.435 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:53:08.435 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:53:10.731 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:53:10.731 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:53:20.218 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 18:53:20.253 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 18:53:26.034 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 18:53:26.097 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:53:26.097 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:54:31.646 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:54:31.649 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:54:32.205 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:54:32.205 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:54:39.335 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 18:54:39.360 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 18:54:42.366 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 18:54:42.447 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:54:42.447 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:57:37.112 -05:00 [INF] Iniciando validación Request UsuarioIniciaSesionRequest
+2026-01-10 18:57:37.127 -05:00 [INF] IniciaSesionAsync(): Iniciando método. Correo a iniciar sesión admin@gmail.com
+2026-01-10 18:57:42.610 -05:00 [INF] IniciaSesionAsync(): El Usuario ha iniciado sesión correctamente. Correo: admin@gmail.com
+2026-01-10 18:57:42.788 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:57:42.788 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:58:07.202 -05:00 [INF] Iniciando validación Request ObtenerMetodoPagoRequest
+2026-01-10 18:58:14.989 -05:00 [INF] Iniciando validación Request ObtenerProductoRequest
+2026-01-10 18:58:19.038 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:58:19.038 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:59:55.182 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:59:55.182 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 18:59:55.715 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 18:59:55.715 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:00:49.423 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:00:49.423 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:01:21.377 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:01:21.456 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:02:10.598 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:02:10.598 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:02:12.816 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:02:12.817 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:02:47.303 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:02:47.361 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:03:17.049 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:03:17.111 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:03:17.838 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:03:17.843 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:03:36.787 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:03:36.794 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:03:56.605 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:03:56.616 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:04:28.425 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:04:28.447 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:04:57.725 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:04:57.744 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:05:06.996 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:05:06.997 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:06:06.576 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:06:06.577 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:06:07.873 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:06:07.881 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:06:13.879 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:06:13.881 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:06:14.666 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:06:14.666 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:06:26.901 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:06:26.903 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:06:27.553 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:06:27.553 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:11:30.936 -05:00 [INF] Iniciando validación Request ObtenerVentaRequest
+2026-01-10 19:11:32.417 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:11:32.417 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:12:20.542 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:12:20.544 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:12:27.532 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:12:27.532 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:12:28.759 -05:00 [INF] Iniciando validación Request ObtenerReporteProductoRequest
+2026-01-10 19:12:29.716 -05:00 [INF] Iniciando validación Request ObtenerReporteCategoriaRequest
+2026-01-10 19:12:29.748 -05:00 [INF] Iniciando validación Request ObtenerCategoriaRequest
+2026-01-10 19:12:29.749 -05:00 [INF] Iniciando validación Request ObtenerMarcaRequest
+2026-01-10 19:12:30.416 -05:00 [INF] Iniciando validación Request ObtenerMarcaRequest
+2026-01-10 19:12:30.429 -05:00 [INF] Iniciando validación Request ObtenerReporteMarcaRequest
+2026-01-10 19:14:39.602 -05:00 [INF] Iniciando validación Request ObtenerVentaRequest
+2026-01-10 19:14:40.569 -05:00 [INF] Iniciando validación Request ObtenerReporteProductoRequest
+2026-01-10 19:14:41.415 -05:00 [INF] Iniciando validación Request ObtenerReporteCategoriaRequest
+2026-01-10 19:14:41.422 -05:00 [INF] Iniciando validación Request ObtenerCategoriaRequest
+2026-01-10 19:14:41.426 -05:00 [INF] Iniciando validación Request ObtenerMarcaRequest
+2026-01-10 19:14:46.691 -05:00 [INF] Iniciando validación Request ObtenerProductoRequest
+2026-01-10 19:14:47.349 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:14:47.349 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:17:45.233 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:17:45.233 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
+2026-01-10 19:17:58.104 -05:00 [INF] Iniciando validación Request ObtenerColaboradoresValidator
+2026-01-10 19:17:58.107 -05:00 [INF] Iniciando validación Request ObtenerResumenReporteRequest
